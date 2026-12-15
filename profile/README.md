@@ -7,31 +7,31 @@
   </a>
 </p>
 
-**Creetivelab is an Istanbul-based software and product studio.** We build web systems, SaaS and mobile apps for companies, deliver AI integrations and UI/UX design, and turn the problems we meet in client work into our own products and ventures.
+### The operating base for every industry.
 
-[Website](https://www.creetivelab.com/en) · [Studio](https://www.creetivelab.com/en/studio) · [Open Lab](https://www.creetivelab.com/en/open-lab) · [Free tools](https://www.creetivelab.com/en/tools) · [Brand & press kit](https://www.creetivelab.com/en/brand)
+**Creetivelab, her sektör için işletim altyapısı kuran İstanbul merkezli bir teknoloji şirketidir.** İşletmelerin günlük operasyonlarını tek bir yerden yönetebildiği, yapay zekâ ajanlarıyla çalışan, modüler ve markalanabilir yazılımlar geliştiriyoruz. Tüm çalışmalarımız sektörden bağımsız, ortak bir altyapı üzerinde yükseliyor.
 
-### Our own products
+- **Ürünler:** Sektörlere özel, yapay zekâ destekli yazılım ürünleri
+- **Studio:** Markalar için web, SaaS, mobil ve yapay zekâ entegrasyonu projeleri
+- **Ventures:** Kendi markalarımız ve girişimlerimiz
+- **Intelligence & Research:** Sektör raporları ve veri
+- **Open Lab:** Yeni mezunlar için beceri, yarışma ve iş platformu
 
-| | |
-|---|---|
-| **Metrigrade** | SEO and GEO that run themselves. |
-| **Flexace OS** | The operating system for flexible workspaces. |
-| **Blueprint Forge** | A website engine shaped by your market. |
+[Web sitesi](https://www.creetivelab.com/tr) · [Stüdyo](https://www.creetivelab.com/tr/studyo) · [Open Lab](https://www.creetivelab.com/tr/acik-lab) · [Ücretsiz araçlar](https://www.creetivelab.com/tr/araclar) · [Marka ve basın kiti](https://www.creetivelab.com/tr/marka)
 
-### Work with us
+### Birlikte çalışalım
 
-Have a product to build or a system to modernize? [Start a project](https://www.creetivelab.com/en/start-project) or write to [hello@creetivelab.com](mailto:hello@creetivelab.com).
+Geliştirmek istediğiniz bir ürün ya da yenilemek istediğiniz bir sistem mi var? [Proje başlatın](https://www.creetivelab.com/tr/proje-baslat) ya da [hello@creetivelab.com](mailto:hello@creetivelab.com) adresine yazın.
 
-### Follow
+### Takip edin
 
 [LinkedIn](https://www.linkedin.com/company/creetivelab/) · [X](https://x.com/creetivelab) · [Instagram](https://www.instagram.com/creetivelabhq/) · [YouTube](https://www.youtube.com/@creetivelab) · [Bluesky](https://bsky.app/profile/creetivelab.com) · [Facebook](https://www.facebook.com/creetivelab) · [Threads](https://www.threads.com/@creetivelabhq)
 
 <details>
-<summary>Türkçe</summary>
+<summary>English</summary>
 
-**Creetivelab, İstanbul merkezli bir yazılım ve ürün stüdyosudur.** Şirketlere web sistemleri, SaaS ve mobil uygulamalar geliştiriyor; yapay zeka entegrasyonu ve UI/UX tasarımı sunuyoruz. Müşteri projelerinde karşılaştığımız sorunları kendi ürünlerimize ve girişimlerimize dönüştürüyoruz.
+**Creetivelab is an Istanbul-based technology company building the operating base for every industry.** We build modular, white-label software that runs on AI agents and lets businesses run their daily operations from one place, all on one shared, sector-agnostic foundation.
 
-[Web sitesi](https://www.creetivelab.com/tr) · [Stüdyo](https://www.creetivelab.com/tr/studyo) · [Açık Lab](https://www.creetivelab.com/tr/acik-lab) · [Ücretsiz araçlar](https://www.creetivelab.com/tr/araclar) · [Marka ve basın kiti](https://www.creetivelab.com/tr/marka) · [Proje başlat](https://www.creetivelab.com/tr/proje-baslat)
+[Website](https://www.creetivelab.com/en) · [Studio](https://www.creetivelab.com/en/studio) · [Open Lab](https://www.creetivelab.com/en/open-lab) · [Start a project](https://www.creetivelab.com/en/start-project)
 
 </details>
